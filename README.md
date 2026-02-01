@@ -1,4 +1,4 @@
-# SMACN - Secure Mobile Ad-Hoc Communication Network
+# SMACN# SMACN - Secure Mobile Ad-Hoc Communication Network
 
 A modern, real-time communication platform for mobile ad-hoc networks with advanced monitoring, broadcasting, and network analytics capabilities.
 
